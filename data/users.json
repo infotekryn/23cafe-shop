@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Demo User",
+        "email": "user@23cafe.test",
+        "password": "$2y$10$FShmVEW6dkvK40tmGow\/meYNLWG1nd.TeMyB4imQUGOqHmXwuti8m",
+        "phone": "0771234567",
+        "address": "Colombo"
+    },
+    {
+        "id": 2,
+        "name": "multifaith",
+        "email": "multifaith.unity@gmail.com",
+        "password": "$2y$10$U2bKOmteII.EXsUezIbW3eH\/xAZJHptZ2cSlVt8YGk2Vocei26tK.",
+        "phone": "0776547269",
+        "address": "horowpothana"
+    },
+    {
+        "id": 3,
+        "name": "insth",
+        "email": "mohammedimmu@gmail.com",
+        "password": "$2y$10$mpP67OVUpdFIP2IFmFiEIO0tXCkDW4dVUqzGE7SoovzZtftzCGhwO",
+        "phone": "",
+        "address": ""
+    }
+]

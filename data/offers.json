@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "title": "Beef Kothu Rotty",
+        "discount": "10%",
+        "price": 1198,
+        "description": "beef  full kothu",
+        "valid_until": "2026-05-11",
+        "active": true,
+        "image": "assets\/uploads\/offers\/offer-20260511174639-ee9e47d7.jpg",
+        "created_at": "2026-05-11 17:39:09"
+    }
+]

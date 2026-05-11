@@ -1,0 +1,250 @@
+[
+    {
+        "id": 1,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "hi",
+        "created_at": "2026-05-11 10:40:20"
+    },
+    {
+        "id": 2,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "how are u",
+        "created_at": "2026-05-11 11:16:27"
+    },
+    {
+        "id": 3,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "hello",
+        "created_at": "2026-05-11 11:17:19"
+    },
+    {
+        "id": 4,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "how are you",
+        "created_at": "2026-05-11 11:35:24"
+    },
+    {
+        "id": 5,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Thanks for your message. Our admin will reply shortly. For faster help, please include your order number or contact number.",
+        "created_at": "2026-05-11 11:35:24",
+        "auto": true
+    },
+    {
+        "id": 6,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "hi",
+        "language": "ta",
+        "created_at": "2026-05-11 11:51:08"
+    },
+    {
+        "id": 7,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Vanakkam! 23 Cafe-ku welcome. Ungalukku epdi help pannalaam?",
+        "language": "ta",
+        "created_at": "2026-05-11 11:51:08",
+        "auto": true
+    },
+    {
+        "id": 8,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "ungeludaye saapapdu enne mari",
+        "language": "ta",
+        "created_at": "2026-05-11 11:51:31"
+    },
+    {
+        "id": 9,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Unga message-ku thanks. Admin seekiram reply pannuvanga. Fast help-ku order number illatti contact number anuppunga.",
+        "language": "ta",
+        "created_at": "2026-05-11 11:51:31",
+        "auto": true
+    },
+    {
+        "id": 10,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "hello",
+        "language": "en",
+        "created_at": "2026-05-11 11:53:38"
+    },
+    {
+        "id": 11,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Hello! Welcome to 23 Cafe. How can we help you today?",
+        "language": "en",
+        "created_at": "2026-05-11 11:53:38",
+        "auto": true
+    },
+    {
+        "id": 12,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "ungetta ippo enne saappadu availble",
+        "language": "ta",
+        "created_at": "2026-05-11 11:54:06"
+    },
+    {
+        "id": 13,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Unga message-ku thanks. Admin seekiram reply pannuvanga. Fast help-ku order number illatti contact number anuppunga.",
+        "language": "ta",
+        "created_at": "2026-05-11 11:54:06",
+        "auto": true
+    },
+    {
+        "id": 14,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "hi",
+        "language": "en",
+        "created_at": "2026-05-11 11:56:57"
+    },
+    {
+        "id": 15,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "kothu, rice",
+        "language": "en",
+        "created_at": "2026-05-11 11:57:13"
+    },
+    {
+        "id": 16,
+        "user_id": 2,
+        "user_name": "multifaith",
+        "sender": "admin",
+        "message": "hi",
+        "language": "en",
+        "created_at": "2026-05-11 11:57:35"
+    },
+    {
+        "id": 17,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "hllo",
+        "language": "en",
+        "created_at": "2026-05-11 16:47:46"
+    },
+    {
+        "id": 18,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Thanks for your message. Our admin will reply shortly. For faster help, please include your order number or contact number.",
+        "language": "en",
+        "created_at": "2026-05-11 16:47:46",
+        "auto": true
+    },
+    {
+        "id": 19,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "hello",
+        "language": "ta",
+        "created_at": "2026-05-11 16:47:53"
+    },
+    {
+        "id": 20,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Vanakkam! 23 Cafe-ku welcome. Ungalukku epdi help pannalaam?",
+        "language": "ta",
+        "created_at": "2026-05-11 16:47:53",
+        "auto": true
+    },
+    {
+        "id": 21,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "hello",
+        "language": "si",
+        "created_at": "2026-05-11 16:48:16"
+    },
+    {
+        "id": 22,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Ayubowan! 23 Cafe \u0dc0\u0dd9\u0dad \u0dc3\u0dcf\u0daf\u0dbb\u0dba\u0dd9\u0db1\u0dca \u0db4\u0dd2\u0dc5\u0dd2\u0d9c\u0db1\u0dd2\u0db8\u0dd4. \u0d94\u0db6\u0da7 \u0d9a\u0ddc\u0dc4\u0ddc\u0db8\u0daf \u0d8b\u0daf\u0dc0\u0dca \u0d9a\u0dbb\u0db1\u0dca\u0db1 \u0d95\u0db1?",
+        "language": "si",
+        "created_at": "2026-05-11 16:48:16",
+        "auto": true
+    },
+    {
+        "id": 23,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "d",
+        "language": "en",
+        "created_at": "2026-05-11 17:23:03"
+    },
+    {
+        "id": 24,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Thanks for your message. Our admin will reply shortly. For faster help, please include your order number or contact number.",
+        "language": "en",
+        "created_at": "2026-05-11 17:23:03",
+        "auto": true
+    },
+    {
+        "id": 25,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "GH",
+        "language": "en",
+        "created_at": "2026-05-11 17:26:50"
+    },
+    {
+        "id": 26,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "customer",
+        "message": "ENNE",
+        "language": "ta",
+        "created_at": "2026-05-11 18:26:14"
+    },
+    {
+        "id": 27,
+        "user_id": 3,
+        "user_name": "insth",
+        "sender": "admin",
+        "message": "Unga message-ku thanks. Admin seekiram reply pannuvanga. Fast help-ku order number illatti contact number anuppunga.",
+        "language": "ta",
+        "created_at": "2026-05-11 18:26:14",
+        "auto": true
+    }
+]

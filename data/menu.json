@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Chicken Kottu",
+        "category": "Meals",
+        "quantity": "Normal",
+        "price": 575,
+        "tag": "Best Seller",
+        "description": "Hot griddle chopped roti with chicken, egg, and cafe spices.",
+        "image": "assets\/uploads\/menu\/menu-20260511100225-8c9a9f4a.webp"
+    },
+    {
+        "id": 4,
+        "name": "Hopper",
+        "category": "Snake",
+        "quantity": "Normal",
+        "price": 39,
+        "tag": "Share",
+        "description": "Golden fries with house dip.",
+        "image": "assets\/uploads\/menu\/menu-20260511100424-e95a3781.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Coffee",
+        "category": "Drinks",
+        "quantity": "Normal",
+        "price": 40,
+        "tag": "Cold",
+        "description": "Chilled coffee with milk and a smooth finish.",
+        "image": "assets\/uploads\/menu\/menu-20260511100551-af4a8064.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Te",
+        "category": "Drinks",
+        "quantity": "Normal",
+        "price": 99,
+        "tag": "Hot",
+        "description": "All tee",
+        "image": "assets\/uploads\/menu\/menu-20260511100759-7d97f834.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Chicken , Beef kothu rotty",
+        "category": "Meals",
+        "quantity": "Full",
+        "price": 750,
+        "tag": "67",
+        "description": "One full kothu 2 peerson, beef or chicken",
+        "image": "assets\/uploads\/menu\/menu-20260511101312-bff39e06.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Chicken , Beef  Rice",
+        "category": "Meals",
+        "quantity": "Full",
+        "price": 749,
+        "tag": "15",
+        "description": "full rice 2 person",
+        "image": "assets\/uploads\/menu\/menu-20260511101457-417935ea.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Cool",
+        "category": "Drinks",
+        "quantity": "Normal",
+        "price": 149,
+        "tag": "16",
+        "description": "Availble for all cools",
+        "image": "assets\/uploads\/menu\/menu-20260511101611-946a3aa2.jpg"
+    }
+]
